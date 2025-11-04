@@ -1,0 +1,8 @@
+npm install react-bootstrap bootstrap libphonenumber-js react-country-flag
+| Goal                  | CSS                 | Bootstrap class   | MUI `sx`             |
+| --------------------- | ------------------- | ----------------- | -------------------- |
+| Vertical scroll       | `overflow-y: auto;` | `overflow-auto`   | `overflowY: "auto"`  |
+| Horizontal scroll     | `overflow-x: auto;` | `overflow-auto`   | `overflowX: "auto"`  |
+| Always show scrollbar | `overflow: scroll;` | `overflow-scroll` | `overflow: "scroll"` |
+| Hide overflow         | `overflow: hidden;` | `overflow-hidden` | `overflow: "hidden"` |
+npm install @mui/material @mui/icons-material @emotion/react @emotion/styled libphonenumber-js react-country-flag react-hook-form react-icons react-router-dom @mui/lab react react-dom

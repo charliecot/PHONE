@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "libphonenumber-js": "^1.12.25",
+    "react-bootstrap": "^2.10.10",
+    "react-country-flag": "^3.1.0"
+  }
+}
